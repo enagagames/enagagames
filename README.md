@@ -1,0 +1,31 @@
+<a href="https://enagagames.com"><img src="banner.png" width="100%" alt="Enaga Games: ships code by day, brews games by night. Mochi, a little white bird in glasses, raises a pint on a branch under the moon."></a>
+
+Indie browser games, made after hours. Play right in your browser, on desktop or phone: nothing to install, no account needed.
+
+## Games
+
+<table>
+<tr>
+<td><a href="https://dopamine.enagagames.com"><img src="dopamine.png" width="128" alt="Dopamine Fishing"></a></td>
+<td>
+<b><a href="https://dopamine.enagagames.com">Dopamine Fishing</a></b> · out now · free<br>
+Drop your line, dodge the deep, hook everything. A pixel fishing game with fever combos, bosses, upgrades and a daily leaderboard.<br>
+Your progress follows you: link a second device with a QR code, or lock your save with a passkey.
+</td>
+</tr>
+<tr>
+<td><img src="mochi-code.svg" width="128" alt="Mochi coding on a laptop"></td>
+<td>
+<b>Next game</b> · brewing<br>
+Something new is in the kettle. Devlogs land on <a href="https://www.youtube.com/@enagagames">YouTube</a> and <a href="https://x.com/enagagames">X</a> first.
+</td>
+</tr>
+</table>
+
+## Find me
+
+[enagagames.com](https://enagagames.com) · [YouTube](https://www.youtube.com/@enagagames) (devlogs) · [X](https://x.com/enagagames) (news) · [itch.io](https://enagagames.itch.io) · [Reddit](https://www.reddit.com/user/EnagaGames)
+
+Enjoying the games? [Buy me a brew on Ko-fi](https://ko-fi.com/enagagames): tips pay for more late nights and more games.
+
+<sub>Bug, press or collab: enagagames.studio@gmail.com · made at night, self-hosted</sub>

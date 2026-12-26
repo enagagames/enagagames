@@ -6,6 +6,14 @@ Indie browser games, made after hours. Play right in your browser, on desktop or
 
 <table>
 <tr>
+<td><a href="https://kanji.enagagames.com"><img src="kanji-wizard.png" width="128" alt="Kanji Wizard: a pixel-art little witch under the moon"></a></td>
+<td>
+<b><a href="https://kanji.enagagames.com">Kanji Wizard</a></b> · out now · N5 tower free<br>
+Draw kanji, cast spells, scare yokai. Climb the tower as a little witch and learn the 80 kanji of the N5 tower, one floor at a time, by drawing each one from memory.<br>
+New to Japanese? Your familiar teaches every kanji before the fight. Works offline too, on desktop and phone.
+</td>
+</tr>
+<tr>
 <td><a href="https://dopamine.enagagames.com"><img src="dopamine.png" width="128" alt="Dopamine Fishing"></a></td>
 <td>
 <b><a href="https://dopamine.enagagames.com">Dopamine Fishing</a></b> · out now · free<br>

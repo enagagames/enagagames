@@ -14,11 +14,11 @@ New to Japanese? Your familiar teaches every kanji before the fight. Works offli
 </td>
 </tr>
 <tr>
-<td><a href="https://dopamine.enagagames.com"><img src="dopamine.png" width="128" alt="Dopamine Fishing"></a></td>
+<td><a href="https://dopamine.enagagames.com"><img src="dopamine.png" width="128" alt="Dopamine Fishing: Mochi, a little white bird in glasses, with a fishing rod at sunset"></a></td>
 <td>
 <b><a href="https://dopamine.enagagames.com">Dopamine Fishing</a></b> · out now · free<br>
-Drop your line, dodge the deep, hook everything. A pixel fishing game with fever combos, bosses, upgrades and a daily leaderboard.<br>
-Your progress follows you: link a second device with a QR code, or lock your save with a passkey.
+Drop your line, dodge the deep, hook everything. A pixel fishing game with fever combos, bosses, upgrades and a new daily challenge every day.<br>
+No account needed. Your progress moves to another device with a code to copy and paste.
 </td>
 </tr>
 <tr>
